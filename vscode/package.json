@@ -1,18 +1,18 @@
 {
-  "name": "vscode",
-  "version": "1.0.0",
-  "description": "",
+  "name": "pixel-stream-player",
+  "version": "2.0.0",
+  "description": "Encodes a video with ffmpeg and streams it to Roblox",
+  "private": true,
   "main": "./src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --env-file-if-exists=.env src/index.js"
+  },
+  "engines": {
+    "node": ">=22.15"
   },
   "author": "decompi",
   "license": "ISC",
   "dependencies": {
-    "@ffmpeg-installer/ffmpeg": "^1.1.0",
-    "express": "^4.19.2",
-    "ffmpeg": "^0.0.4",
-    "fluent-ffmpeg": "^2.1.3",
-    "jimp": "^0.22.12"
+    "mongodb": "^7.10.1"
   }
 }

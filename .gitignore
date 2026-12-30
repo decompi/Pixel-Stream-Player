@@ -1,6 +1,15 @@
+.DS_Store
+.env
+node_modules/
+vscode/cache/
 vscode/images
-vscode/package-lock.json
-vscode/node_modules/
-vscode/small.mp4
+
+# ur movies stay on ur pc
+movies/
+
+# github rejects anything over 100mb
+*.mp4
+*.zip
+
 roblox/client/deprecated
 TODO
