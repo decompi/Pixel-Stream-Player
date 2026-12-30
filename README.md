@@ -6,7 +6,7 @@ Roflix: a movie menu inside Roblox that plays your own videos, with picture and 
 - **Sound:** rebuilt live in stereo out of thousands of tiny sine waves and some filtered noise, using only sounds that come with Roblox.
 - **Menu:** artwork, rows, details and Continue Watching. There is no character, players go straight to it.
 
-This clip shows an older version, before the menu and the sound:
+An older clip, from before the movie menu, 720p and sound were added:
 
 https://github.com/decompi/Pixel-Stream-Player/assets/57551042/09ebced2-2ee9-4ebd-8e6b-3011bc9772bc
 
